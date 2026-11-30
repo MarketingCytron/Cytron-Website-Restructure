@@ -1318,3 +1318,7 @@ a.hai__cart.hai__cart--enq:hover{background:var(--primary);color:#fff}
 .hz-catc__art--duo img{position:absolute;object-fit:contain;object-position:center bottom}
 .hz-catc__art--duo img:first-child{right:2%;bottom:8%;width:72%;height:92%}
 .hz-catc__art--duo img + img{left:2%;bottom:2%;width:44%;height:58%}
+/* IoT card products larger (store photos have wide white margins) */
+.hz-catc__art--duo img:first-child{right:-6%;bottom:2%;width:86%;height:100%;transform:scale(1.25);transform-origin:right bottom}
+.hz-catc__art--duo img + img{left:-2%;bottom:-4%;width:52%;height:66%;transform:scale(1.25);transform-origin:left bottom}
+.hz-catc:hover .hz-catc__art--duo img.is-cut{transform:scale(1.3)}
