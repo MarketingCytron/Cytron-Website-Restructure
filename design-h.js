@@ -561,7 +561,7 @@ function hzCutImage(img, thr) {
     fetch(src, { mode: 'cors' }).then(function (r) { if (!r.ok) throw 0; return r.blob(); })
       .then(function (b) { return createImageBitmap(b); })
       .then(function (bm) {
-        hzCutImage(bm, 232).toBlob(function (out) {
+        hzCutImage(bm, +im.getAttribute('data-hz-thr') || 232).toBlob(function (out) {
           if (!out) throw 0;
           im.onload = function () { im.classList.add('is-cut'); };
           im.src = URL.createObjectURL(out);

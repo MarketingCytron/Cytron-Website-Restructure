@@ -1312,3 +1312,9 @@ a.hai__cart.hai__cart--enq:hover{background:var(--primary);color:#fff}
 .hz-catc--wide .hz-catc__art{width:42%;height:96%}
 @media (max-width:1100px){.hz-catc--wide{min-height:158px}.hz-catc--wide .hz-catc__art{width:56%;height:80%}.hz-catc--wide .hz-catc__txt b{font-size:16px}}
 @media (max-width:600px){.hz-catc,.hz-catc--wide{min-height:118px;padding:12px 10px 10px}.hz-catc__txt b,.hz-catc--wide .hz-catc__txt b{font-size:13.5px}.hz-catc__foot i{width:26px;height:26px}.hz-catc__art,.hz-catc--wide .hz-catc__art{width:58%;height:60%}}
+
+/* IoT & Wireless card: two Milesight LoRaWAN products (UG65 gateway + EM300-TH sensor), 30 Nov (user) */
+.hz-catc__art--duo{display:block}
+.hz-catc__art--duo img{position:absolute;object-fit:contain;object-position:center bottom}
+.hz-catc__art--duo img:first-child{right:2%;bottom:8%;width:72%;height:92%}
+.hz-catc__art--duo img + img{left:2%;bottom:2%;width:44%;height:58%}
