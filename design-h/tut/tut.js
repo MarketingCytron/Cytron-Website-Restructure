@@ -98,7 +98,9 @@
   const latest = l => sort(l, 'latest');
   const countIn = (list, p) => list.reduce((n, t) => n + (p(t) ? 1 : 0), 0);
   const HOME = 'design-h-tutorials.html', CAT = 'design-h-tutorials-category.html', ART = 'design-h-tutorial.html';
-  const href = t => `${ART}?slug=${encodeURIComponent(t.slug)}`;
+  // The water flow sensor tutorial opens the interactive mockup (quick questions while reading)
+  const INTERACTIVE = { 'interface-water-flow-sensor-using-esp32-board': 'design-h-tutorial-interactive.html' };
+  const href = t => INTERACTIVE[t.slug] || `${ART}?slug=${encodeURIComponent(t.slug)}`;
   const catHref = (id, sub) => `${CAT}?id=${id}${sub ? '&cat=' + sub : ''}`;
   function primaryCat(t) { const c = t.categories.find(id => catById[id] && catById[id].parentId) || t.categories[0]; return c ? catById[c] : null; }
 
