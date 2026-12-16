@@ -1350,3 +1350,25 @@ a.hai__cart.hai__cart--enq:hover{background:var(--primary);color:#fff}
   .hz-path .hz-pathc .hz-catc__txt > span{display:block;font-size:12.5px}
   .hz-path .hz-pathc .hz-catc__art{width:42%;height:88%;right:0;bottom:-4%}
 }
+
+/* Guest hero (16 Dec 2026): live slider images + Industry banner. Full width, no side banners. */
+.hz-bns--full{grid-template-columns:minmax(0,1fr)}
+.hz-sl--img{background:#0E2533}
+.hz-sl--img .hz-sl__slide{display:block}
+.hz-sl__pic{display:block;line-height:0}
+.hz-sl__pic img{display:block;width:100%;height:auto}
+.hz-ind{position:relative;display:block;overflow:hidden;aspect-ratio:1280/360;container-type:inline-size;color:#fff;text-decoration:none;background:#0A1626 var(--ind-bg) center/cover no-repeat}
+.hz-ind__txt{position:absolute;left:5.5cqw;top:50%;transform:translateY(-50%);display:flex;flex-direction:column;align-items:flex-start;gap:1.6cqw;width:48cqw}
+.hz-ind__txt small{font-size:max(11px,1.15cqw);font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#7fd3f2}
+.hz-ind__txt b{font-size:3.5cqw;line-height:1.12;font-weight:700;letter-spacing:-.01em;text-wrap:balance}
+.hz-ind__txt i{display:inline-flex;align-items:center;min-height:max(30px,3.2cqw);padding:0 1.8cqw;border-radius:6px;background:var(--cta);font-style:normal;font-weight:600;font-size:max(12px,1.2cqw)}
+.hz-ind:hover .hz-ind__txt i{background:#cf4e08}
+.hz-ind__prod{position:absolute;right:7cqw;top:50%;transform:translateY(-50%);height:92%;width:auto;aspect-ratio:1;filter:drop-shadow(0 18px 22px rgba(0,0,0,.45))}
+@media (max-width:760px){
+  .hz-ind{aspect-ratio:5/3}
+  .hz-ind__txt{left:6cqw;width:56cqw;gap:3cqw}
+  .hz-ind__txt small{font-size:max(10px,2.6cqw)}
+  .hz-ind__txt b{font-size:5.6cqw}
+  .hz-ind__txt i{min-height:34px;padding:0 14px;font-size:13px}
+  .hz-ind__prod{right:1cqw;top:auto;bottom:12%;transform:none;height:50%}
+}

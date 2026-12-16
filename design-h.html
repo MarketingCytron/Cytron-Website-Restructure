@@ -10,7 +10,7 @@
 <link rel="preload" href="fonts/Roboto-Bold.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="site.css?v=05cf86bf">
 <link rel="stylesheet" href="design-d.css?v=5cb0b305">
-<link rel="stylesheet" href="design-h.css?v=69">
+<link rel="stylesheet" href="design-h.css?v=71">
 <script>
 /* Design H: one address, three homepages. Pick the mode before the page paints. */
 (function () {
@@ -216,168 +216,70 @@
 <!-- ===== Guest homepage (store mode), 2 Dec 2026 (user approved layout). Same style as the Industry homepage, mixed audience:
      hero slider (12 live slides) > Find your path > Shop by Category > Best Sellers / Latest / On Sale > Shop by Brand > Latest Tutorials > What We Offer.
      Data read from my.cytron.io on 2 Dec 2026 (guest view). All ids start with hz-g so tabs and carousels stay separate from the Industry sections. ===== -->
-<section class="wrap hz-bns" data-for="store" id="hz-g-bns" aria-label="Featured">
+<!-- Guest hero (live my.cytron.io, read 16 Dec 2026): the live desktop slider images, LO/PO slide removed (Khai), plus one Industry banner.
+     Mobile follows the live phone slider (ARCADE:BIT, Maker SUMO RP2350 have phone images 500x300); slides marked data-desk are removed on phones by the small script below. -->
+<section class="wrap hz-bns hz-bns--full" data-for="store" id="hz-g-bns" aria-label="Featured">
   <h1 class="hz-vh">Cytron Technologies Malaysia: Raspberry Pi, Arduino, micro:bit, robotics, IoT and industrial hardware</h1>
-  <div class="hz-sl" data-hz-slider role="region" aria-roledescription="carousel" aria-label="Featured products">
+  <div class="hz-sl hz-sl--img" data-hz-slider role="region" aria-roledescription="carousel" aria-label="Featured products">
     <div class="hz-sl__track" aria-live="off">
-      <div class="hz-sl__slide is-active" role="group" aria-roledescription="slide" aria-label="1 of 12: Maker Sumo RP2350 Controller">
-        <a class="hz-bn hz-bn--hero" href="https://my.cytron.io/p-maker-sumo-rp2350-controller" data-text="light" data-btn-color="orange" data-cutout data-btn-pos="1"
-           style="--bn-bg:radial-gradient(60% 85% at 76% 50%,rgba(0,164,219,.30) 0,rgba(0,164,219,0) 70%),linear-gradient(120deg,#0E2533 0%,#14384C 100%);--bn-art:url(https://static.cytron.io/image/cache/catalog/products/MAKER-SUMO-RP2350/maker-sumo-rp2350-banner-layout-12-800x800.png)">
-          <div class="hz-bn__text">
-            <span class="hz-bn__tag">New &middot; Maker Sumo RP2350</span>
-            <h2 class="hz-bn__main">Punches above its weight</h2>
-            <span class="hz-bn__sub"><span>Built for 1kg sumo</span><span>5A continuous per channel</span><span>20A peak</span></span></div>
-          <span class="hz-bn__btn">Learn More</span>
-        </a>
+      <div class="hz-sl__slide is-active" role="group" aria-roledescription="slide" aria-label="1 of 9: ARCADE:BIT" data-name="ARCADE:BIT">
+        <a class="hz-sl__pic" href="https://my.cytron.io/p-v-arcadebit"><picture><source media="(max-width:760px)" srcset="https://static.cytron.io/image/cache/catalog/banner/home-slider-my-mobile/mobile-banner-arcadebit-500x300.png"><img src="https://static.cytron.io/image/catalog/banner/home-slider-my-desktop/website-banner.png" width="1280" height="360" alt="ARCADE:BIT"></picture></a>
       </div>
-      <div class="hz-sl__slide" role="group" aria-roledescription="slide" aria-label="2 of 12: Maker ESP32">
-        <a class="hz-bn hz-bn--hero" href="https://my.cytron.io/p-maker-esp32-bundle" data-text="light" data-btn-color="orange" data-cutout data-btn-pos="1"
-           style="--bn-bg:radial-gradient(60% 85% at 76% 50%,rgba(0,164,219,.30) 0,rgba(0,164,219,0) 70%),linear-gradient(120deg,#0E2533 0%,#14384C 100%);--bn-art:url(https://static.cytron.io/image/cache/catalog/products/V-MAKER-ESP32/maker-esp32-a-800x800.png)">
-          <div class="hz-bn__text">
-            <span class="hz-bn__tag">Maker ESP32</span>
-            <h2 class="hz-bn__main">Simplifying ESP32 for Beginners</h2></div>
-          <span class="hz-bn__btn">Learn More</span>
-        </a>
+      <div class="hz-sl__slide" role="group" aria-roledescription="slide" aria-label="2 of 9: Maker SUMO RP2350" data-name="Maker SUMO RP2350">
+        <a class="hz-sl__pic" href="https://my.cytron.io/p-maker-sumo-rp2350-controller"><picture><source media="(max-width:760px)" srcset="https://static.cytron.io/image/cache/catalog/banner/home-slider-my-mobile/makersumomobile-1-500x300.png"><img src="https://static.cytron.io/image/catalog/banner/home-slider-my-desktop/makersumorp2350-webbanner-1.png" width="1280" height="360" alt="Maker SUMO RP2350" loading="lazy"></picture></a>
       </div>
-      <div class="hz-sl__slide" role="group" aria-roledescription="slide" aria-label="3 of 12: IRIV EdgeAI Safety Box">
-        <a class="hz-bn hz-bn--hero" href="https://my.cytron.io/iriv-edgeai-safety-box" data-text="light" data-btn-color="orange" data-btn-pos="1" data-scene
-           style="--bn-bg:radial-gradient(60% 85% at 76% 50%,rgba(0,164,219,.30) 0,rgba(0,164,219,0) 70%),linear-gradient(120deg,#0E2533 0%,#14384C 100%);--bn-art:none">
-          <!-- Application scene (like the live banner): a worker seen through the CCTV, with helmet and vest detected by IRIV EdgeAI.
-               Box positions are % of the photo (site-supervisor.webp, 928 x 1152). -->
-          <span class="hz-bn__scene" aria-hidden="true">
-            <span class="hz-scn"><img src="https://static.cytron.io/image/catalog/cms-block/iriv-edge-ai-safety-box/site-supervisor.webp" alt="">
-              <i class="hz-det" style="left:31%;top:14.5%;width:40%;height:19%"><b>Helmet &#10003;</b></i>
-              <i class="hz-det" style="left:13%;top:57%;width:68.5%;height:42%"><b>Hi-vis vest &#10003;</b></i></span>
-            <span class="hz-hud"><i></i>LIVE &middot; CAM 2</span>
-          </span>
-          <div class="hz-bn__text">
-            <span class="hz-bn__tag">IRIV EdgeAI Safety Box</span>
-            <h2 class="hz-bn__main">Know your PPE compliance. In real time.</h2>
-            <span class="hz-bn__sub"><span>Helmet &amp; hi-vis detection</span><span>Uses the CCTV you already have</span><span>Every shift</span></span></div>
-          <span class="hz-bn__btn">Learn More</span>
-        </a>
+      <div class="hz-sl__slide" role="group" aria-roledescription="slide" aria-label="3 of 9: Maker ESP32" data-name="Maker ESP32" data-desk>
+        <a class="hz-sl__pic" href="https://my.cytron.io/p-maker-esp32-bundle"><picture><img src="https://static.cytron.io/image/catalog/banner/home-slider-international-desktop/website-banner.png" width="1280" height="360" alt="Maker ESP32" loading="lazy"></picture></a>
       </div>
-      <div class="hz-sl__slide" role="group" aria-roledescription="slide" aria-label="4 of 12: MDDRC5 Motor Driver">
-        <a class="hz-bn hz-bn--hero" href="https://my.cytron.io/p-5-amp-7v-30v-dc-motor-driver-for-r-c-2-channels" data-text="light" data-btn-color="orange" data-cutout data-btn-pos="1"
-           style="--bn-bg:radial-gradient(60% 85% at 76% 50%,rgba(0,164,219,.30) 0,rgba(0,164,219,0) 70%),linear-gradient(120deg,#0E2533 0%,#14384C 100%);--bn-art:url(https://static.cytron.io/image/cache/catalog/products/MDDRC5/mddrc5-a1-800x800.png)">
-          <div class="hz-bn__text">
-            <span class="hz-bn__tag">MDDRC5</span>
-            <h2 class="hz-bn__main">Same Simple Control. More Room to Compete.</h2>
-            <span class="hz-bn__sub"><span>Familiar MDDRC10-style RC control</span><span>Built for compact competition robots</span></span></div>
-          <span class="hz-bn__btn">Explore MDDRC5</span>
-        </a>
+      <div class="hz-sl__slide" role="group" aria-roledescription="slide" aria-label="4 of 9: MDDRC5" data-name="MDDRC5" data-desk>
+        <a class="hz-sl__pic" href="https://my.cytron.io/p-5-amp-7v-30v-dc-motor-driver-for-r-c-2-channels"><picture><img src="https://static.cytron.io/image/catalog/banner/home-slider-international-desktop/mddrc5-web-banner.png" width="1280" height="360" alt="MDDRC5" loading="lazy"></picture></a>
       </div>
-      <div class="hz-sl__slide" role="group" aria-roledescription="slide" aria-label="5 of 12: Arduino VENTUNO Q">
-        <a class="hz-bn hz-bn--hero" href="https://my.cytron.io/p-arduino-ventuno-q-16gb-ram-64gb-emmc" data-text="light" data-btn-color="orange" data-cutout data-btn-pos="1"
-           style="--bn-bg:radial-gradient(60% 85% at 76% 50%,rgba(0,164,219,.30) 0,rgba(0,164,219,0) 70%),linear-gradient(120deg,#0E2533 0%,#14384C 100%);--bn-art:url(https://static.cytron.io/image/cache/catalog/products/ARD-VTN-Q-1664/ard-vtn-q-1664-a-800x800.png)">
-          <div class="hz-bn__text">
-            <span class="hz-bn__tag">Arduino&reg; VENTUNO&trade; Q</span>
-            <h2 class="hz-bn__main">Where AI Takes Action</h2>
-            <span class="hz-bn__sub"><span>Accelerated dual-brain architecture</span><span>For real-world AI</span></span></div>
-          <span class="hz-bn__btn">Learn More</span>
-        </a>
+      <div class="hz-sl__slide" role="group" aria-roledescription="slide" aria-label="5 of 9: Arduino UNO Q" data-name="Arduino UNO Q" data-desk>
+        <a class="hz-sl__pic" href="https://my.cytron.io/p-arduino-ventuno-q-16gb-ram-64gb-emmc"><picture><img src="https://static.cytron.io/image/catalog/banner/home-slider-international-desktop/web-banner-2-2.png" width="1280" height="360" alt="Arduino UNO Q" loading="lazy"></picture></a>
       </div>
-      <div class="hz-sl__slide" role="group" aria-roledescription="slide" aria-label="6 of 12: Cellular HAT for Raspberry Pi">
-        <a class="hz-bn hz-bn--hero" href="https://my.cytron.io/4g-5g-cellular-raspberry-pi-hat-with-antenna" data-text="light" data-btn-color="orange" data-cutout data-btn-pos="1"
-           style="--bn-bg:radial-gradient(60% 85% at 76% 50%,rgba(0,164,219,.30) 0,rgba(0,164,219,0) 70%),linear-gradient(120deg,#0E2533 0%,#14384C 100%);--bn-art:url(https://static.cytron.io/image/cache/catalog/products/V-HAT-EBD0/npi-product-20-800x800.png)">
-          <div class="hz-bn__text">
-            <span class="hz-bn__tag">No WiFi? No problem.</span>
-            <h2 class="hz-bn__main">Teltonika 4G/5G Cellular HAT for Raspberry Pi</h2>
-            <span class="hz-bn__sub"><span>4G &amp; 5G high-speed internet</span><span>Raspberry Pi 4 &amp; 5</span><span>Antennas by Cytron</span></span></div>
-          <span class="hz-bn__btn">Buy Now</span>
-        </a>
+      <div class="hz-sl__slide" role="group" aria-roledescription="slide" aria-label="6 of 9: Raspberry Pi 4 Model B 3GB" data-name="Raspberry Pi 4 Model B 3GB" data-desk>
+        <a class="hz-sl__pic" href="https://my.cytron.io/p-raspberry-pi-4-model-b-3gb"><picture><img src="https://static.cytron.io/image/catalog/banner/home-slider-international-desktop/rpi-web-banner.png" width="1280" height="360" alt="Raspberry Pi 4 Model B 3GB" loading="lazy"></picture></a>
       </div>
-      <div class="hz-sl__slide" role="group" aria-roledescription="slide" aria-label="7 of 12: Raspberry Pi 4 Model B 3GB">
-        <a class="hz-bn hz-bn--hero" href="https://my.cytron.io/p-raspberry-pi-4-model-b-3gb" data-text="light" data-btn-color="orange" data-btn-pos="1"
-           style="--bn-bg:radial-gradient(60% 85% at 76% 50%,rgba(0,164,219,.30) 0,rgba(0,164,219,0) 70%),linear-gradient(120deg,#0E2533 0%,#14384C 100%);--bn-art:url(design-h/img/home-slide-rpi4.webp?v=3);--bn-art-size:auto 64%;--bn-art-size-m:auto 30%">
-          <div class="hz-bn__text">
-            <span class="hz-bn__tag">Raspberry Pi Approved Reseller</span>
-            <h2 class="hz-bn__main">Code, build, automate and create with Raspberry Pi 4 Model B</h2>
-            <span class="hz-bn__sub"><span>3GB RAM</span><span>Ready stock</span><span>Now in Malaysia</span></span></div>
-          <span class="hz-bn__btn">Get Yours Now</span>
-        </a>
+      <div class="hz-sl__slide" role="group" aria-roledescription="slide" aria-label="7 of 9: STRIKER:BIT" data-name="STRIKER:BIT" data-desk>
+        <a class="hz-sl__pic" href="https://my.cytron.io/p-strikerbit-soccer-competition-kit"><picture><img src="https://static.cytron.io/image/catalog/banner/home-slider-my-desktop/web-banner.png" width="1280" height="360" alt="STRIKER:BIT" loading="lazy"></picture></a>
       </div>
-      <div class="hz-sl__slide" role="group" aria-roledescription="slide" aria-label="8 of 12: Raspberry Pi Touch Display 2">
-        <a class="hz-bn hz-bn--hero" href="https://my.cytron.io/p-raspberry-pi-10.1-inch-dsi-touch-screen-display-2" data-text="light" data-btn-color="orange" data-btn-pos="1"
-           style="--bn-bg:radial-gradient(60% 85% at 76% 50%,rgba(0,164,219,.30) 0,rgba(0,164,219,0) 70%),linear-gradient(120deg,#0E2533 0%,#14384C 100%);--bn-art:url(design-h/img/home-slide-touch-display-2.webp);--bn-art-size:auto 86%;--bn-art-size-m:auto 36%">
-          <div class="hz-bn__text">
-            <span class="hz-bn__tag">New launch &middot; Raspberry Pi Touch Display 2</span>
-            <h2 class="hz-bn__main">Larger screen. Better control.</h2>
-            <span class="hz-bn__sub"><span>10.1&Prime; portrait display</span><span>10-point multi-touch</span><span>1200 &times; 1920</span><span>For Raspberry Pi 5 &amp; CM</span></span></div>
-          <span class="hz-bn__btn">Learn More</span>
-        </a>
+      <div class="hz-sl__slide" role="group" aria-roledescription="slide" aria-label="8 of 9: EDU PICO V2" data-name="EDU PICO V2" data-desk>
+        <a class="hz-sl__pic" href="https://my.cytron.io/p-edu-pico-2-project-innovation-kit-for-pico-2-w"><picture><img src="https://static.cytron.io/image/catalog/banner/home-slider-my-desktop/edu-pico-v2-website-banner.png" width="1280" height="360" alt="EDU PICO V2" loading="lazy"></picture></a>
       </div>
-      <div class="hz-sl__slide" role="group" aria-roledescription="slide" aria-label="9 of 12: iMD16 Industrial Motor Driver">
-        <a class="hz-bn hz-bn--hero" href="https://my.cytron.io/p-16amp-7-30v-industrial-dc-motor-driver" data-text="light" data-btn-color="orange" data-cutout data-btn-pos="1"
-           style="--bn-bg:radial-gradient(60% 85% at 76% 50%,rgba(0,164,219,.30) 0,rgba(0,164,219,0) 70%),linear-gradient(120deg,#0E2533 0%,#14384C 100%);--bn-art:url(https://static.cytron.io/image/cache/catalog/products/IMD16/imd16-a-800x800.png)">
-          <div class="hz-bn__text">
-            <span class="hz-bn__tag">New &middot; Industrial Series</span>
-            <h2 class="hz-bn__main">iMD16 Industrial Motor Driver, ready to install</h2>
-            <span class="hz-bn__sub"><span>16A, 7&ndash;30V DC</span><span>Metal enclosure</span><span>Built-in controls</span></span></div>
-          <span class="hz-bn__btn">Explore Now</span>
-        </a>
-      </div>
-      <div class="hz-sl__slide" role="group" aria-roledescription="slide" aria-label="10 of 12: We Accept LO/PO">
-        <a class="hz-bn hz-bn--hero" href="https://my.cytron.io/accept-lo" data-text="light" data-btn-color="orange" data-cutout data-btn-pos="1"
-           style="--bn-bg:radial-gradient(60% 85% at 76% 50%,rgba(0,164,219,.30) 0,rgba(0,164,219,0) 70%),linear-gradient(120deg,#0E2533 0%,#14384C 100%);--bn-art:url(https://static.cytron.io/image/cache/catalog/products/V-KIT-REKABIT-RBT/kit-rekabit-rbt-d-800x800.png)">
-          <div class="hz-bn__text">
-            <span class="hz-bn__tag">We Accept LO/PO</span>
-            <h2 class="hz-bn__main">Send us your Quotation Request</h2>
-            <span class="hz-bn__sub"><span>Schools &amp; government agencies</span><span>LO / PO accepted</span></span></div>
-          <span class="hz-bn__btn">Get Quote Now</span>
-        </a>
-      </div>
-      <div class="hz-sl__slide" role="group" aria-roledescription="slide" aria-label="11 of 12: STRIKER:BIT">
-        <a class="hz-bn hz-bn--hero" href="https://my.cytron.io/p-strikerbit-soccer-competition-kit" data-text="light" data-btn-color="orange" data-cutout data-btn-pos="1"
-           style="--bn-bg:radial-gradient(60% 85% at 76% 50%,rgba(0,164,219,.30) 0,rgba(0,164,219,0) 70%),linear-gradient(120deg,#0E2533 0%,#14384C 100%);--bn-art:url(https://static.cytron.io/image/cache/catalog/products/V-STRIKERBIT/strikerbit-main-image-wb-a-800x800.png)">
-          <div class="hz-bn__text">
-            <span class="hz-bn__tag">Team Blue vs Team Red</span>
-            <h2 class="hz-bn__main">STRIKER:BIT. Now Everyone Can Play</h2></div>
-          <span class="hz-bn__btn">Order Now</span>
-        </a>
-      </div>
-      <div class="hz-sl__slide" role="group" aria-roledescription="slide" aria-label="12 of 12: EDU PICO V2">
-        <a class="hz-bn hz-bn--hero" href="https://my.cytron.io/p-edu-pico-2-project-innovation-kit-for-pico-2-w" data-text="light" data-btn-color="orange" data-cutout data-btn-pos="1"
-           style="--bn-bg:radial-gradient(60% 85% at 76% 50%,rgba(0,164,219,.30) 0,rgba(0,164,219,0) 70%),linear-gradient(120deg,#0E2533 0%,#14384C 100%);--bn-art:url(https://static.cytron.io/image/cache/catalog/products/V-EDU-PICO2/edu-pico2-main-image-800x800.png)">
-          <div class="hz-bn__text">
-            <span class="hz-bn__tag">Educational kit for learning Python</span>
-            <h2 class="hz-bn__main">Learn electronics and Python with EDU PICO V2</h2>
-            <span class="hz-bn__sub"><span>Beginner friendly</span><span>Learn Python</span><span>All-in-one</span><span>For students &amp; educators</span></span></div>
-          <span class="hz-bn__btn">Explore EDU PICO V2</span>
+      <div class="hz-sl__slide" role="group" aria-roledescription="slide" aria-label="9 of 9: Industry &amp; Enterprise" data-name="Industry &amp; Enterprise">
+        <a class="hz-ind" href="design-h-industry.html" style="--ind-bg:url('https://static.cytron.io/image/catalog/cms-block/industry-top-slider/ind-hero-factory-bg.webp')">
+          <span class="hz-ind__txt"><small>Industry &amp; Enterprise</small><b>Automate, Control and Connect Every Machine</b><i>Explore Industry</i></span>
+          <img class="hz-ind__prod" src="https://static.cytron.io/image/catalog/cms-block/industry-top-slider/ind-hero-picontrol-cm5.webp" width="800" height="800" alt="IRIV PiControl CM5 industrial controller" loading="lazy">
         </a>
       </div>
     </div>
     <button type="button" class="hz-sl__arrow hz-sl__arrow--prev" data-hz-sl-prev aria-label="Previous slide"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
     <button type="button" class="hz-sl__arrow hz-sl__arrow--next" data-hz-sl-next aria-label="Next slide"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
     <div class="hz-sl__nav">
-      <button type="button" class="hz-sl__dot" aria-label="Show slide 1: Maker Sumo RP2350 Controller" aria-current="true"><b></b></button>
-      <button type="button" class="hz-sl__dot" aria-label="Show slide 2: Maker ESP32"><b></b></button>
-      <button type="button" class="hz-sl__dot" aria-label="Show slide 3: IRIV EdgeAI Safety Box"><b></b></button>
-      <button type="button" class="hz-sl__dot" aria-label="Show slide 4: MDDRC5 Motor Driver"><b></b></button>
-      <button type="button" class="hz-sl__dot" aria-label="Show slide 5: Arduino VENTUNO Q"><b></b></button>
-      <button type="button" class="hz-sl__dot" aria-label="Show slide 6: Cellular HAT for Raspberry Pi"><b></b></button>
-      <button type="button" class="hz-sl__dot" aria-label="Show slide 7: Raspberry Pi 4 Model B 3GB"><b></b></button>
-      <button type="button" class="hz-sl__dot" aria-label="Show slide 8: Raspberry Pi Touch Display 2"><b></b></button>
-      <button type="button" class="hz-sl__dot" aria-label="Show slide 9: iMD16 Industrial Motor Driver"><b></b></button>
-      <button type="button" class="hz-sl__dot" aria-label="Show slide 10: We Accept LO/PO"><b></b></button>
-      <button type="button" class="hz-sl__dot" aria-label="Show slide 11: STRIKER:BIT"><b></b></button>
-      <button type="button" class="hz-sl__dot" aria-label="Show slide 12: EDU PICO V2"><b></b></button>
+      <button type="button" class="hz-sl__dot" aria-label="Show slide 1: ARCADE:BIT" aria-current="true" data-name="ARCADE:BIT"><b></b></button>
+      <button type="button" class="hz-sl__dot" aria-label="Show slide 2: Maker SUMO RP2350" data-name="Maker SUMO RP2350"><b></b></button>
+      <button type="button" class="hz-sl__dot" aria-label="Show slide 3: Maker ESP32" data-name="Maker ESP32" data-desk><b></b></button>
+      <button type="button" class="hz-sl__dot" aria-label="Show slide 4: MDDRC5" data-name="MDDRC5" data-desk><b></b></button>
+      <button type="button" class="hz-sl__dot" aria-label="Show slide 5: Arduino UNO Q" data-name="Arduino UNO Q" data-desk><b></b></button>
+      <button type="button" class="hz-sl__dot" aria-label="Show slide 6: Raspberry Pi 4 Model B 3GB" data-name="Raspberry Pi 4 Model B 3GB" data-desk><b></b></button>
+      <button type="button" class="hz-sl__dot" aria-label="Show slide 7: STRIKER:BIT" data-name="STRIKER:BIT" data-desk><b></b></button>
+      <button type="button" class="hz-sl__dot" aria-label="Show slide 8: EDU PICO V2" data-name="EDU PICO V2" data-desk><b></b></button>
+      <button type="button" class="hz-sl__dot" aria-label="Show slide 9: Industry &amp; Enterprise" data-name="Industry &amp; Enterprise"><b></b></button>
       <button type="button" class="hz-sl__pause" aria-label="Pause slideshow" aria-pressed="false"><svg viewBox="0 0 24 24" width="12" height="12" aria-hidden="true"><path class="i-pause" d="M7 5h3v14H7zM14 5h3v14h-3z" fill="currentColor"/><path class="i-play" d="M8 5l11 7-11 7z" fill="currentColor"/></svg></button>
     </div>
   </div>
-  <div class="hz-bns__side">
-    <!-- Guest small banners (2 Dec): 1 We Accept LO/PO (schools and agencies), 2 Free Shipping & Fast Local Delivery (live "We do offer"). -->
-    <a class="hz-bn hz-bn--small" href="https://my.cytron.io/accept-lo" data-text="light" data-layout="a"
-       style="--bn-bg:radial-gradient(55% 90% at 80% 50%,rgba(0,164,219,.28) 0,rgba(0,164,219,0) 70%),linear-gradient(120deg,#0E2533 0%,#14384C 100%);--bn-art:none;--scn-tint:rgba(14,37,51,.22)">
-      <span class="hz-bn__scene hz-bn__scene--photo" aria-hidden="true"><img class="hz-scene-img hz-scene-img--sq" src="https://static.cytron.io/image/cache/catalog/products/V-KIT-IRIV/img-7214-800x800.jpg" alt=""></span>
-      <div class="hz-bn__text"><h2 class="hz-bn__main">We Accept LO/PO. Send your quotation request</h2></div>
-    </a>
-    <a class="hz-bn hz-bn--small hz-bn--ship" href="https://my.cytron.io/delivery-information" data-text="light" data-layout="a"
-       style="--bn-bg:radial-gradient(55% 90% at 80% 50%,rgba(255,255,255,.22) 0,rgba(255,255,255,0) 70%),linear-gradient(120deg,#006E97 0%,#00A4DB 100%);--bn-art:url('data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%20120%2080%22%20fill=%22none%22%20stroke=%22%23fff%22%20stroke-width=%223%22%20stroke-linecap=%22round%22%20stroke-linejoin=%22round%22%3E%3Cpath%20d=%22M8%2014h62v40H8z%22%20fill=%22rgba(255,255,255,.12)%22/%3E%3Cpath%20d=%22M70%2028h22l16%2016v10H70z%22%20fill=%22rgba(255,255,255,.2)%22/%3E%3Cpath%20d=%22M78%2034h12l8%208H78z%22/%3E%3Ccircle%20cx=%2228%22%20cy=%2258%22%20r=%228%22%20fill=%22%23006E97%22/%3E%3Ccircle%20cx=%2290%22%20cy=%2258%22%20r=%228%22%20fill=%22%23006E97%22/%3E%3Cpath%20d=%22M2%2026h14M0%2036h12%22/%3E%3C/svg%3E')">
-      <div class="hz-bn__text"><h2 class="hz-bn__main">Free Shipping &amp; Fast Local Delivery</h2><span class="hz-bn__note">Peninsular Malaysia, min. RM9.99 &middot; 1&ndash;3 working days</span></div>
-    </a>
-  </div>
 </section>
+<script>
+/* Phones: keep only the slides that have a phone banner on the live site (ARCADE:BIT, Maker SUMO RP2350) and the Industry banner. */
+(function () {
+  if (!window.matchMedia || !matchMedia('(max-width:760px)').matches) return;
+  var s = document.getElementById('hz-g-bns'); if (!s) return;
+  [].forEach.call(s.querySelectorAll('[data-desk]'), function (e) { e.parentNode.removeChild(e); });
+  var sl = s.querySelectorAll('.hz-sl__slide'), dt = s.querySelectorAll('.hz-sl__dot');
+  [].forEach.call(sl, function (e, k) { e.setAttribute('aria-label', (k + 1) + ' of ' + sl.length + ': ' + e.getAttribute('data-name')); });
+  [].forEach.call(dt, function (e, k) { e.setAttribute('aria-label', 'Show slide ' + (k + 1) + ': ' + e.getAttribute('data-name')); });
+})();
+</script>
 <!-- Guest. Find your path (2 Dec): sends visitors to the Industry or Education experience. "Make Industry my homepage" opens the personalise popup on Industry (Education mode is still a placeholder). -->
 <section class="d-sec wrap hz-sec hz-path" data-for="store" id="hz-g-path" aria-labelledby="hz-g-path-h"><div class="d-head"><div><p class="eyebrow">Find Your Path</p><h2 id="hz-g-path-h">What are you building?</h2></div></div>
   <div class="hz-cats hz-path__grid"><a class="hz-catc hz-catc--wide hz-pathc" href="design-h-industry.html"><span class="hz-catc__art" aria-hidden="true"><img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-hz-cut="https://static.cytron.io/image/cache/catalog/products/V-IRIV-PICONTROL/v-iriv-picontrol-main-3-500x500.jpg" alt="" loading="lazy"></span><span class="hz-catc__txt"><small>For companies and engineers</small><b>Industry &amp; Enterprise</b><span>Controllers, sensors, edge AI and engineering support</span></span><span class="hz-catc__foot"><i><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i><span>Explore Industry</span></span></a><a class="hz-catc hz-catc--wide hz-pathc" href="https://my.cytron.io/education"><span class="hz-catc__art" aria-hidden="true"><img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-hz-cut="https://static.cytron.io/image/cache/catalog/products/V-KIT-REKABIT-RBT/kit-rekabit-rbt-d-500x500.png" alt="" loading="lazy"></span><span class="hz-catc__txt"><small>For schools, students and makers</small><b>Education &amp; Makers</b><span>Robotics kits, micro:bit, Pico and classroom solutions</span></span><span class="hz-catc__foot"><i><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i><span>Explore Education</span></span></a></div>
