@@ -27,6 +27,7 @@
   var page = document.body.getAttribute('data-h-page');   // 'industry' on design-h-industry.html, 'tutorials' on the tutorial pages
   if (mock) mock.textContent = page === 'industry' ? 'DESIGN H · Industry page · internal mockup'
     : page === 'industry-articles' ? 'DESIGN H · ' + (document.body.getAttribute('data-h-badge') || 'Industry Articles') + ' · internal mockup'
+    : page === 'notice' ? 'DESIGN H · Notice · internal mockup'
     : page === 'tutorials' ? 'DESIGN H · Tutorials · ' + MODES[ctx].badge + ' view · internal mockup'
     : 'DESIGN H · ' + MODES[ctx].badge + ' homepage · internal mockup';
 
