@@ -1398,3 +1398,5 @@ a.hai__cart.hai__cart--enq:hover{background:var(--primary);color:#fff}
   .hz-ptabs--cat .hz-ptabs__tab{font-size:14px;padding:8px 14px}
   .hz-ptabs__acts .d-head__act{padding-bottom:10px}
 }
+/* Guest Brands logo carousel (17 Dec 2026): 10 tiles on desktop so the 100px brand logos stay sharp */
+@media (min-width:1101px){.hz-blogos.d-car--logos{--n:10}}
