@@ -1384,3 +1384,17 @@ a.hai__cart.hai__cart--enq:hover{background:var(--primary);color:#fff}
 .hz-fix__prod{position:absolute;right:-6cqw;bottom:-4cqw;width:50cqw;height:auto;aspect-ratio:1;filter:drop-shadow(0 10px 14px rgba(0,0,0,.35))}
 @media (max-width:1100px){.hz-fix{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}}
 @media (max-width:760px){.hz-fix{gap:12px;margin-top:16px}.hz-fix__tile{border-radius:12px}}
+
+/* Guest Shop by Category (17 Dec 2026): category tabs as pills. Desktop wraps onto 2 rows; phone scrolls sideways. */
+.hz-ptabs--cat .hz-ptabs__head{border-bottom:0;margin-bottom:14px;display:block}
+.hz-ptabs--cat .hz-ptabs__tabs{flex-wrap:wrap;gap:10px;overflow:visible;margin:0;padding:0;border:0}
+.hz-ptabs--cat .hz-ptabs__tab{padding:9px 18px;margin:0;border:1px solid var(--line);border-radius:999px;background:#fff;font-size:15px;font-weight:600;line-height:1.2;color:var(--ink);white-space:nowrap}
+.hz-ptabs--cat .hz-ptabs__tab:hover{border-color:var(--primary);color:var(--primary)}
+.hz-ptabs--cat .hz-ptabs__tab[aria-selected="true"]{background:var(--primary);border-color:var(--primary);color:#fff}
+.hz-ptabs__acts .d-head__act{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:0 0 12px}
+.hz-ptabs__acts .d-head__act[hidden]{display:none}
+@media (max-width:760px){
+  .hz-ptabs--cat .hz-ptabs__tabs{flex-wrap:nowrap;overflow-x:auto;gap:8px;margin:0 calc(-1 * var(--g,16px));padding:0 var(--g,16px) 2px;border:0}
+  .hz-ptabs--cat .hz-ptabs__tab{font-size:14px;padding:8px 14px}
+  .hz-ptabs__acts .d-head__act{padding-bottom:10px}
+}
