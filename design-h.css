@@ -1337,10 +1337,6 @@ a.hai__cart.hai__cart--enq:hover{background:var(--primary);color:#fff}
 .hz-path .hz-pathc .hz-catc__foot{color:#fff;font-size:14px}
 .hz-path .hz-pathc + .hz-pathc{background:radial-gradient(70% 90% at 82% 70%,rgba(255,159,28,.20) 0,rgba(255,159,28,0) 65%),linear-gradient(135deg,#1E2A22 0%,#0E1712 100%)}
 .hz-path .hz-pathc + .hz-pathc .hz-catc__txt small{color:#FFC078}
-.hz-path__set{margin:14px 0 0;font-size:14px;color:var(--muted,#5b6670);text-align:center}
-.hz-path__btn{margin-left:4px;padding:0;border:0;background:none;font:inherit;font-weight:600;color:var(--primary);text-decoration:underline;text-underline-offset:3px;cursor:pointer}
-.hz-path__btn:hover{color:var(--primary-hover)}
-.hz-path__btn:focus-visible{outline:2px solid var(--brand);outline-offset:2px;border-radius:2px}
 @media (max-width:1100px){.hz-path .hz-pathc{min-height:180px}.hz-path .hz-pathc .hz-catc__txt b{font-size:20px}.hz-path .hz-pathc .hz-catc__art{width:44%;height:96%;right:2%;bottom:-4%}.hz-path .hz-pathc .hz-catc__txt{max-width:56%}}
 @media (max-width:600px){
   .hz-path .hz-path__grid{grid-template-columns:minmax(0,1fr)}
