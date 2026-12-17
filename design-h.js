@@ -570,3 +570,13 @@ function hzCutImage(img, thr) {
       .catch(function () { im.src = src; im.classList.add('is-cut', 'is-raw'); });
   });
 })();
+
+/* Sticky personalize bar: keep it directly under the sticky header (17 Dec 2026) */
+(function () {
+  var hdr = document.querySelector('.hdr');
+  if (!hdr) return;
+  function set() { document.documentElement.style.setProperty('--hdr-h', hdr.getBoundingClientRect().height + 'px'); }
+  set();
+  if (window.ResizeObserver) new ResizeObserver(set).observe(hdr);
+  window.addEventListener('resize', set);
+})();
