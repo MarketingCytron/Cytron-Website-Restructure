@@ -9,7 +9,7 @@ These are static HTML mockups for IT to build from. They are **not** the live si
 
 - **Live mockup:** https://marketingcytron.github.io/Cytron-Website-Restructure/
 - **Current site vs Design D, side by side:** https://marketingcytron.github.io/Cytron-Website-Restructure/compare.html
-- **Full design spec:** see the *Design D handoff* document shared by Marketing. It covers sections, tokens, components, behaviour and open items.
+- **Full design spec:** see the *Design D handoff* PDF (`Design-D-handoff.pdf`, no longer in this repo; kept in the Drive folder `Website-Mockup/docs`). It covers sections, tokens, components, behaviour and open items.
 
 ## Pages
 
